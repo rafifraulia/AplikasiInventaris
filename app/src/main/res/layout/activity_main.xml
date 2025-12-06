@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F9FAFB"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Judul -->
+    <ImageView
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@drawable/ryz1" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selamat Datang di Aplikasi Inventaris Barang Perusahan"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginBottom="20dp"
+        android:textAlignment="center"/>
+
+    <!-- Tombol Data Barang -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data Barang"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#1ABC9C"
+        app:cornerRadius="24dp"
+        android:padding="12dp"/>
+
+    <!-- Tombol Informasi Aplikasi -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Informasi Aplikasi"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#5B2A86"
+        app:cornerRadius="24dp"
+        android:padding="12dp"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
